@@ -1,3 +1,7 @@
+/*
+* @file: splash.c
+* @authors: Nabilah, Nikita
+*/
 #include "cprocessing.h"
 #include "splash.h"
 #include "mainmenu.h"

@@ -1,3 +1,7 @@
+/*
+* @file: endmenu.c
+* @authors: Nikita
+*/
 #include "cprocessing.h"
 #include "game.h"
 #include "math.h"

@@ -1,3 +1,7 @@
+/*
+* @file: debug.h
+* @authors: Michelle
+*/
 #pragma once
 #include "cprocessing.h"
 #include <stdbool.h>

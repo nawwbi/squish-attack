@@ -1,3 +1,7 @@
+/*
+* @file: combat.c
+* @authors: Nikita, Fang Rong, Michelle, Nabilah
+*/
 #include <math.h>
 #include "cprocessing.h"
 #include "combat.h"

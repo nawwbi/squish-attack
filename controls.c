@@ -1,3 +1,7 @@
+/*
+* @file: Controls.c
+* @authors: Nikita
+*/
 #include "cprocessing.h"
 #include "controls.h"
 #include "mainmenu.h"

@@ -1,3 +1,7 @@
+/*
+* @file: math.c
+* @authors: Nabilah
+*/
 #include <math.h>
 #include "cprocessing.h"
 #include "math.h"

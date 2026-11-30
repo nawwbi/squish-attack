@@ -1,3 +1,7 @@
+/*
+* @file: settingscontrols.c
+* @authors: Michelle
+*/
 #include "cprocessing.h"
 #include "settingscontrols.h"
 #include "controls.h"

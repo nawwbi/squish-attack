@@ -1,3 +1,7 @@
+/*
+* @file: animation.h
+* @authors: Nabilah
+*/
 #pragma once
 #include <stdbool.h>
 

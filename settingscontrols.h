@@ -1,3 +1,7 @@
+/*
+* @file: settingscontrol.h
+* @authors: Michelle
+*/
 #pragma once
 
 void Settings_Controls_Init(void);

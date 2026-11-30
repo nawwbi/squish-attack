@@ -1,3 +1,7 @@
+/*
+* @file: mainmenu.c
+* @authors: Nabilah, Nikita
+*/
 #include "cprocessing.h"
 #include "game.h"
 #include "math.h"

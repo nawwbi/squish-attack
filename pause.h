@@ -1,3 +1,7 @@
+/*
+* @file: pause.h
+* @authors: Michelle
+*/
 #pragma once
 
 void Pause_Menu_Init(void);

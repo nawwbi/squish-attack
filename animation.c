@@ -1,3 +1,7 @@
+/*
+* @file: animation.c
+* @authors: Nabilah
+*/
 #include "cprocessing.h"
 #include "constants.h"
 #include <stdbool.h>

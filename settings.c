@@ -1,3 +1,7 @@
+/*
+* @file: settings.c
+* @authors: Michelle
+*/
 #include "cprocessing.h"
 #include "math.h"
 #include "ui.h"

@@ -1,3 +1,7 @@
+/*
+* @file: constants.h
+* @authors: Fang Rong, Nabilah
+*/
 #pragma once
 
 // existing skill enums: basic attack, ultimate

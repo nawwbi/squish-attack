@@ -1,3 +1,7 @@
+/*
+* @file: ui.c
+* @authors: Nabilah
+*/
 #include <math.h>
 #include "cprocessing.h"
 #include "ui.h"

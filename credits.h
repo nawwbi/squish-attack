@@ -1,3 +1,7 @@
+/*
+* @file: credits.h
+* @authors: Nikita
+*/
 #pragma once
 
 void Credits_Init(void);

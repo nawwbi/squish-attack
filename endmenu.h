@@ -1,3 +1,7 @@
+/*
+* @file: endmenu.h
+* @authors: Nikita
+*/
 #pragma once
 
 #include <stdbool.h>

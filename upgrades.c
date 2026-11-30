@@ -1,3 +1,8 @@
+/*
+* @file: upgrades.c
+* @authors: Nabilah
+* @co-authors: Michelle
+*/
 #include "cprocessing.h"
 #include "math.h"
 #include "ui.h"

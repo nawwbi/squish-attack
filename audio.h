@@ -1,3 +1,7 @@
+/*
+* @file: audio.h
+* @authors: Nikita
+*/
 #pragma once
 
 #include "cprocessing.h"

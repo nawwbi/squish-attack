@@ -1,3 +1,7 @@
+/*
+* @file: settings.h
+* @authors: Michelle
+*/
 #pragma once
 
 void Update_Audio(void);

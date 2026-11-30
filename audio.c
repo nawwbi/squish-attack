@@ -1,3 +1,7 @@
+/*
+* @file: audio.c
+* @authors: Nikita
+*/
 #include "cprocessing.h"
 #include "audio.h"
 

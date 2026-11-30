@@ -1,3 +1,7 @@
+/*
+* @file: main.c
+* @authors: Nabilah
+*/
 #include "cprocessing.h"
 #include "splash.h"
 

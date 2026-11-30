@@ -1,3 +1,7 @@
+/*
+* @file: math.h
+* @authors: Nabilah
+*/
 #pragma once
 #include <stdbool.h>
 

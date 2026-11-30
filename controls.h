@@ -1,3 +1,7 @@
+/*
+* @file: controls.h
+* @authors: Nikita
+*/
 #pragma once
 
 void Controls_Init(void);

@@ -1,3 +1,7 @@
+/*
+* @file: game.c
+* @authors: Nabilah, Fang Rong, Michelle, Nikita
+*/
 #include "cprocessing.h"
 #include "math.h"
 #include "ui.h"

@@ -1,3 +1,7 @@
+/*
+* @file: credits.c
+* @authors: Nikita
+*/
 #include "cprocessing.h"
 #include "credits.h"
 #include "mainmenu.h"

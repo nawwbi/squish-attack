@@ -1,3 +1,8 @@
+/*
+* @file: constants.c
+* @authors: Fang Rong, Nabilah
+*/
+
 #include "constants.h"
 #include "cprocessing.h"
 
