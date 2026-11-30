@@ -17,9 +17,9 @@ static bool frame_forward = false;
 static bool frame_rewind = false;
 
 #define MAX_FRAMES 120
-static int saved_fireball_x[MAX_FRAMES];
-static int saved_soundwave_x[MAX_FRAMES];
-static int saved_enemy_x[MAX_FRAMES];
+static float saved_fireball_x[MAX_FRAMES];
+static float saved_soundwave_x[MAX_FRAMES];
+static float saved_enemy_x[MAX_FRAMES];
 static float saved_player_hp[MAX_FRAMES];
 static float saved_enemy_hp[MAX_FRAMES];
 static int saved_frames = 0;
@@ -32,9 +32,9 @@ static char last_output[80] = "Type 'help' and press ENTER";
 // game.c variables
 extern struct Characters player;
 extern struct Characters* current_enemy;
-extern int fireball_x;
-extern int soundwave_x;
-extern int enemy_x;
+extern float fireball_x;
+extern float soundwave_x;
+extern float enemy_x;
 extern int current_round;
 extern int current_level;
 extern bool player_turn;
@@ -173,7 +173,7 @@ void Debug_Draw_Collision_Circles(void) {
         CP_Graphics_DrawCircle((float)fireball_x, (float)PLAYER_Y_AXIS, 90.0f);
 
         // display x coordinate above the fireball
-        sprintf_s(coord_buf, sizeof(coord_buf), "X: %d", fireball_x);
+        sprintf_s(coord_buf, sizeof(coord_buf), "X: %.0f", fireball_x);
         CP_Settings_Fill(CP_Color_Create(255, 255, 255, 255));
         CP_Settings_TextSize(24);
         CP_Settings_TextAlignment(CP_TEXT_ALIGN_H_CENTER, CP_TEXT_ALIGN_V_MIDDLE);
@@ -186,7 +186,7 @@ void Debug_Draw_Collision_Circles(void) {
         CP_Graphics_DrawCircle((float)soundwave_x, (float)ENEMY_Y_AXIS, 90.0f);
 
         // display x coordinate above the soundwave
-        sprintf_s(coord_buf, sizeof(coord_buf), "X: %d", soundwave_x);
+        sprintf_s(coord_buf, sizeof(coord_buf), "X: %.0f", soundwave_x);
         CP_Settings_Fill(CP_Color_Create(255, 255, 255, 255));
         CP_Settings_TextSize(24);
         CP_Settings_TextAlignment(CP_TEXT_ALIGN_H_CENTER, CP_TEXT_ALIGN_V_MIDDLE);
@@ -370,7 +370,7 @@ void Debug_Draw(void) {
     sprintf_s(buf, sizeof(buf), "[key C] Hitboxes: %s", show_hitboxes ? "ON" : "OFF");
     CP_Font_DrawText(buf, 25.0f, 362.0f);
 
-    sprintf_s(buf, sizeof(buf), "Fireball X: %d | Wave X: %d", fireball_x, soundwave_x);
+    sprintf_s(buf, sizeof(buf), "Fireball X: %.0f | Soundwave X: %.0f", fireball_x, soundwave_x);
     CP_Settings_Fill(CP_Color_Create(200, 200, 200, 255));
     CP_Font_DrawText(buf, 25.0f, 388.0f);
 
