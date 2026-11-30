@@ -1,6 +1,6 @@
 /*
 * @file: splash.h
-* @authors: Nabilah
+* @authors: Nikita
 */
 #pragma once
 

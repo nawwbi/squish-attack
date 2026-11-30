@@ -1,6 +1,7 @@
 /*
 * @file: game.c
-* @authors: Nabilah, Fang Rong, Michelle, Nikita
+* @authors: Nabilah, Fang Rong
+* @co-authors: Michelle, Nikita
 */
 #include "cprocessing.h"
 #include "math.h"

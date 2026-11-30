@@ -77,33 +77,33 @@ void Main_Menu_Update(void)
         CP_Font_DrawText("Credits", 800.0f, 515.0f);
         CP_Font_DrawText("Quit", 800.0f, 630.0f);
         
-        int playClicked = Is_Area_Clicked(800.0f, 300.0f, 300.0f, 80.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+        int play_clicked = Is_Area_Clicked(800.0f, 300.0f, 300.0f, 80.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
-        if (playClicked == 1)
+        if (play_clicked == 1)
         {
             Audio_Play_Button_Click();
             CP_Engine_SetNextGameState(Level_Intro_Init, Level_Intro_Update, Level_Intro_Exit);
         }
 
-        int controlsClicked = Is_Area_Clicked(800.0f, 415.0f, 300.0f, 80.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+        int controls_clicked = Is_Area_Clicked(800.0f, 415.0f, 300.0f, 80.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
-        if (controlsClicked == 1)
+        if (controls_clicked == 1)
         {
             Audio_Play_Button_Click();
             CP_Engine_SetNextGameState(Controls_Init, Controls_Update, Controls_Exit);
         }
 
-        int creditsClicked = Is_Area_Clicked(800.0f, 530.0f, 300.0f, 80.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+        int credits_clicked = Is_Area_Clicked(800.0f, 530.0f, 300.0f, 80.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
-        if (creditsClicked == 1)
+        if (credits_clicked == 1)
         {
             Audio_Play_Button_Click();
             CP_Engine_SetNextGameState(Credits_Init, Credits_Update, Credits_Exit);
         }
 
-        int quitClicked = Is_Area_Clicked(800.0f, 645.0f, 300.0f, 80.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+        int quit_clicked = Is_Area_Clicked(800.0f, 645.0f, 300.0f, 80.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
-        if (quitClicked == 1)
+        if (quit_clicked == 1)
         {
             Audio_Play_Button_Click();
             main_confirm_quit = true;

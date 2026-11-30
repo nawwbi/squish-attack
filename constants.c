@@ -1,6 +1,6 @@
 /*
 * @file: constants.c
-* @authors: Fang Rong, Nabilah
+* @authors: Nabilah
 */
 
 #include "constants.h"

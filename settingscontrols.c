@@ -169,9 +169,9 @@ void Settings_Controls_Update(void)
         CP_Settings_TextSize(60);
         CP_Font_DrawText("Back", 250.0f, 735.0f);
 
-        int backClicked = Is_Area_Clicked(250.0f, 750.0f, 400.0f, 150.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+        int back_clicked = Is_Area_Clicked(250.0f, 750.0f, 400.0f, 150.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
-        if (backClicked == 1)
+        if (back_clicked == 1)
         {
             Audio_Play_Button_Click();
             is_controls = false;

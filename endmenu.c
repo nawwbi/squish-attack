@@ -103,17 +103,17 @@ void End_Menu_Update(void)
         CP_Font_DrawText("Play Again", 800.0f, 465.0f);
         CP_Font_DrawText("Quit", 800.0f, 585.0f);
         
-        int playClicked = Is_Area_Clicked(800.0f, 480.0f, 400.0f, 120.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+        int play_clicked = Is_Area_Clicked(800.0f, 480.0f, 400.0f, 120.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
-        if (playClicked == 1)
+        if (play_clicked == 1)
         {
             Audio_Play_Button_Click();
             CP_Engine_SetNextGameState(Level_Intro_Init, Level_Intro_Update, Level_Intro_Exit);
         }
 
-        int quitClicked = Is_Area_Clicked(800.0f, 600.0f, 400.0f, 120.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+        int quit_clicked = Is_Area_Clicked(800.0f, 600.0f, 400.0f, 120.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
-        if (quitClicked == 1)
+        if (quit_clicked == 1)
         {
             Audio_Play_Button_Click();
             end_confirm_quit = true;
@@ -137,19 +137,19 @@ void End_Menu_Update(void)
         CP_Font_DrawText("Yes", 680.0f, 490.0f);
         CP_Font_DrawText("No", 920.0f, 490.0f);
 
-        int yesClicked = Is_Area_Clicked(680.0f, 500.0f, 200.0f, 70.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+        int yes_clicked = Is_Area_Clicked(680.0f, 500.0f, 200.0f, 70.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
-        int noClicked = Is_Area_Clicked(920.0f, 500.0f, 200.0f, 70.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+        int no_clicked = Is_Area_Clicked(920.0f, 500.0f, 200.0f, 70.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
         // yes closes the application
-        if (yesClicked == 1)
+        if (yes_clicked == 1)
         {
             Audio_Play_Button_Click();
             CP_Engine_Terminate();
         }
 
         // no closes popup and stays on win screen
-        if (noClicked == 1)
+        if (no_clicked == 1)
         {
             Audio_Play_Button_Click();
             end_confirm_quit = false;

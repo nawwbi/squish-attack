@@ -124,13 +124,13 @@ void Controls_Update(void)
 
 
     // check left and right page buttons
-    int leftClicked = Is_Area_Clicked(375.0f, 420.0f, 100.0f, 100.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+    int left_clicked = Is_Area_Clicked(375.0f, 420.0f, 100.0f, 100.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
-    int rightClicked = Is_Area_Clicked(1225.0f, 420.0f, 100.0f, 100.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+    int right_clicked = Is_Area_Clicked(1225.0f, 420.0f, 100.0f, 100.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
 
     // go to previous page
-    if (leftClicked == 1)
+    if (left_clicked == 1)
     {
         Audio_Play_Button_Click();
 
@@ -143,7 +143,7 @@ void Controls_Update(void)
     }
 
     // go to next page
-    if (rightClicked == 1)
+    if (right_clicked == 1)
     {
         Audio_Play_Button_Click();
 
@@ -162,9 +162,9 @@ void Controls_Update(void)
     CP_Settings_TextSize(60);
     CP_Font_DrawText("Back", 250.0f, 735.0f);
 
-    int backClicked = Is_Area_Clicked(250.0f, 750.0f, 400.0f, 150.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
+    int back_clicked = Is_Area_Clicked(250.0f, 750.0f, 400.0f, 150.0f, CP_Input_GetMouseX(), CP_Input_GetMouseY());
 
-    if (backClicked == 1)
+    if (back_clicked == 1)
     {
         Audio_Play_Button_Click();
         CP_Engine_SetNextGameState(Main_Menu_Init, Main_Menu_Update, Main_Menu_Exit);

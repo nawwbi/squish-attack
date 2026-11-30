@@ -24,8 +24,8 @@ const float METEORITE_MOVEMENT_DURATION = 0.60f;
 
 void Character_Animation(CP_Image sprite, bool is_player, bool top, float x) {
 
-    int imageWidth = CP_Image_GetWidth(sprite);
-    int imageHeight = CP_Image_GetHeight(sprite);
+    int image_width = CP_Image_GetWidth(sprite);
+    int image_height = CP_Image_GetHeight(sprite);
 
     timer += CP_System_GetDt();
     if (timer >= FRAME_DURATION) {
@@ -33,7 +33,7 @@ void Character_Animation(CP_Image sprite, bool is_player, bool top, float x) {
         frame = (frame + 1) % FRAME_COUNT;
     }
 
-    float frameWidth = imageWidth / (float)FRAME_COUNT;
+    float frame_width = image_width / (float)FRAME_COUNT;
 
     CP_Image_DrawSubImage(
         sprite,
@@ -41,10 +41,10 @@ void Character_Animation(CP_Image sprite, bool is_player, bool top, float x) {
         (is_player) ? PLAYER_Y_AXIS : ENEMY_Y_AXIS,   // where to draw
         (is_player) ? 180.0f : 220.0f,
         (is_player) ? 220.0f : 150.0f,                       // size on screen
-        frame * frameWidth, 
-        ((top) ? 0 : imageHeight) / 2.0f,          // top-left of the source frame (u0, v0)
-        (frame + 1) * frameWidth,       // right edge of the source frame (u1)
-        imageHeight / ((top) ? 2.0f : 1.0f),                    // bottom edge (v1)
+        frame * frame_width, 
+        ((top) ? 0 : image_height) / 2.0f,          // top-left of the source frame (u0, v0)
+        (frame + 1) * frame_width,       // right edge of the source frame (u1)
+        image_height / ((top) ? 2.0f : 1.0f),                    // bottom edge (v1)
         255
     );
 }
@@ -55,10 +55,10 @@ void Spaceship_Animation(CP_Image sprite) {
         return;
     }
 
-    float imageWidth = (float)CP_Image_GetWidth(sprite);
-    float imageHeight = (float)CP_Image_GetHeight(sprite);
+    float image_width = (float)CP_Image_GetWidth(sprite);
+    float image_height = (float)CP_Image_GetHeight(sprite);
 
-    float frameWidth = imageWidth / (float)FRAME_COUNT;
+    float frame_width = image_width / (float)FRAME_COUNT;
 
     CP_Image_DrawSubImage(
         sprite,
@@ -66,10 +66,10 @@ void Spaceship_Animation(CP_Image sprite) {
         ENEMY_Y_AXIS - 150,   // where to draw
         380,
         470,                       // size on screen
-        frame * frameWidth,
+        frame * frame_width,
         0,          // top-left of the source frame (u0, v0)
-        (frame + 1) * frameWidth,       // right edge of the source frame (u1)
-        imageHeight,                    // bottom edge (v1)
+        (frame + 1) * frame_width,       // right edge of the source frame (u1)
+        image_height,                    // bottom edge (v1)
         225
     );
 
@@ -103,31 +103,31 @@ void Meteorite_Animation(CP_Image sprite) {
         return;
     }
 
-    float imageWidth = (float)CP_Image_GetWidth(sprite);
-    float imageHeight = (float)CP_Image_GetHeight(sprite);
+    float image_width = (float)CP_Image_GetWidth(sprite);
+    float image_height = (float)CP_Image_GetHeight(sprite);
 
-    float frameWidth = imageWidth / (float)FRAME_COUNT;
-    float movementProgress = meteorite_movement_timer / METEORITE_MOVEMENT_DURATION;
-    if (movementProgress > 1.0f) movementProgress = 1.0f;
+    float frame_width = image_width / (float)FRAME_COUNT;
+    float movement_progress = meteorite_movement_timer / METEORITE_MOVEMENT_DURATION;
+    if (movement_progress > 1.0f) movement_progress = 1.0f;
 
-    float startX = PLAYER_X_AXIS;
-    float startY = PLAYER_Y_AXIS;
-    float endX = ENEMY_X_AXIS;
-    float endY = ENEMY_Y_AXIS;
+    float start_x = PLAYER_X_AXIS;
+    float start_y = PLAYER_Y_AXIS;
+    float end_x = ENEMY_X_AXIS;
+    float end_y = ENEMY_Y_AXIS;
 
-    float currentX = startX + (endX - startX) * movementProgress;
-    float currentY = startY + (endY - startY) * movementProgress;
+    float current_x = start_x + (end_x - start_x) * movement_progress;
+    float current_y = start_y + (end_y - start_y) * movement_progress;
 
     CP_Image_DrawSubImage(
         sprite,
-        currentX,
-        currentY,   // where to draw (interpolated position)
+        current_x,
+        current_y,   // where to draw (interpolated position)
         200,
         150,                       // size on screen
-        frame * frameWidth,
+        frame * frame_width,
         0,          // top-left of the source frame (u0, v0)
-        (frame + 1) * frameWidth,       // right edge of the source frame (u1)
-        imageHeight,                    // bottom edge (v1)
+        (frame + 1) * frame_width,       // right edge of the source frame (u1)
+        image_height,                    // bottom edge (v1)
         225
     );
 
@@ -165,10 +165,10 @@ void Bubble_Animation(CP_Image sprite) {
         return;
     }
 
-    float imageWidth = (float)CP_Image_GetWidth(sprite);
-    float imageHeight = (float)CP_Image_GetHeight(sprite);
+    float image_width = (float)CP_Image_GetWidth(sprite);
+    float image_height = (float)CP_Image_GetHeight(sprite);
 
-    float frameWidth = imageWidth / (float)FRAME_COUNT;
+    float frame_width = image_width / (float)FRAME_COUNT;
 
     CP_Image_DrawSubImage(
         sprite,
@@ -176,10 +176,10 @@ void Bubble_Animation(CP_Image sprite) {
         PLAYER_Y_AXIS,   // where to draw
         300,
         300,                       // size on screen
-        frame * frameWidth,
+        frame * frame_width,
         0,          // top-left of the source frame (u0, v0)
-        (frame + 1) * frameWidth,       // right edge of the source frame (u1)
-        imageHeight,                    // bottom edge (v1)
+        (frame + 1) * frame_width,       // right edge of the source frame (u1)
+        image_height,                    // bottom edge (v1)
         225
     );
 

@@ -1,6 +1,7 @@
 /*
 * @file: constants.h
-* @authors: Fang Rong, Nabilah
+* @authors: Nabilah
+* @co-authors: Fang Rong
 */
 #pragma once
 

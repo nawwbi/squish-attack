@@ -1,6 +1,6 @@
 /*
 * @file: splash.c
-* @authors: Nabilah, Nikita
+* @authors: Nikita
 */
 #include "cprocessing.h"
 #include "splash.h"
